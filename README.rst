@@ -1,3 +1,28 @@
+*********
+LutraDock
+*********
+
+LutraDock is an independent fork of `Lutris <https://github.com/lutris/lutris>`_
+for Linux. We build features and fix bugs around installing games, managing
+storage and keeping offline installers available.
+
+GOG installer cache
+===================
+
+Choose **Download only** in the GOG installer to cache the setup files
+without installing the game. LutraDock checks cached files before reusing
+them on a later install.
+
+Development
+===========
+
+Use ``main`` for ongoing development. The application still uses the Lutris
+name and configuration directories. Back up your library before testing a
+development build against an existing installation.
+
+Report fork-specific issues at `LutraDock Issues <https://github.com/blakkguard/lutradock/issues>`_.
+The original Lutris documentation and upstream funding links follow.
+
 ******
 Lutris
 ******
