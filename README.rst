@@ -1,3 +1,7 @@
+This app was created with Codex under the direction of Blakkguard.
+
+This credit applies to LutraDock, Blakkguard’s fork of Lutris.
+
 *********
 LutraDock
 *********
