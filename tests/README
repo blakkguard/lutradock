@@ -1,18 +1,11 @@
 Manual test suite
 -----------------
 
-These steps must be followed and succeed for each new release of Lutris.
-It is advised to run these tests on a clean system (a 2nd computer or a dual
-boot should be helpful here).
-
-Supported systems:
-The tests should be run on any of these systems (32 or 64bit):
-    - Ubuntu LTS and current
-    - OpenSUSE current
-    - Fedora current
-    - Debian testing or sid (stable isn't supported officially)
-    - Archlinux
-Any other distribution is good but is not a requirement.
+Run these manual tests on a clean Linux installation with Lutris’s runtime
+dependencies available. Use a disposable environment where possible. The
+upstream release test matrix covers current Ubuntu (including LTS),
+openSUSE, and Fedora releases, Debian testing or unstable, and Arch Linux.
+Record the distribution and version when reporting results from any system.
 
 0. Take note of your testing config
 
@@ -30,30 +23,18 @@ Write down the following:
 mv ~/.cache/lutris ~/.cache/lutris.bak
 mv ~/.local/share/lutris ~/.local/share/lutris.bak
 
-* Remove any runner globally installed.
-
-sudo apt-get remove wine
-sudo apt-get remove steam
+* Start with Wine and Steam absent from the test environment. On a dedicated test system, use its package manager if you need to remove an existing installation.
 
 * Create an empty folder to put your games in.
 
 mkdir ~/games-testing
 
-2. Get and install lutris
+2. Start the build under test
 
-* Fetch the code
-
-git clone https://github.com/lutris/lutris
-cd lutris
-
-option 1: install with python
-
-sudo python setup.py install
-
-option 2: package and install the .deb/.rpm (better)
-
-# This step will require you to have the required packaging tools
-make build-all
+From the repository checkout, run ./bin/lutris with the runtime
+dependencies installed. To test a packaged build, install the matching
+package with the test system’s package manager and launch it from the
+application menu.
 
 Scenario 1: Launching Lutris
 - You can find a lutris icon in your menu/launcher (Unity dash, GS launcher,
